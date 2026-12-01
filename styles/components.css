@@ -1,0 +1,49 @@
+.button{
+  font-weight:800;
+  line-height:140%;
+  text-align: center;
+  font-size:17px;
+}
+.image{
+  margin-bottom:120px;
+}
+.section{
+  
+}
+/*list */
+.list-wrapper{
+  max-width:var(--layout-width);
+  display:flex;
+  gap:24px;
+  justify-content: center;
+  margin: 0 auto;
+}
+.list_label{
+  color:var(--color-bg-secondary);
+  font-weight:700;
+  font-size:24px;
+  line-height:120%;
+  margin:0;
+  padding-bottom: 24px;
+}
+.list_item{
+  color:var(--color-text-secondary);
+  font-size:18px;
+  line-height:140%;
+  font-weight:500;
+  margin:0;
+  margin-bottom: 24px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.item_social{
+  color:var(--color-bg-secondary);
+  font-size:17px;
+}
+.list_item img{
+  width:24px;
+  height:24px;
+  flex-shrink: 0;
+  display: block;
+}

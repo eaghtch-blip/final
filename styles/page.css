@@ -1,0 +1,231 @@
+/* section styles */
+.section{
+  margin-bottom:60px;
+}
+.section_blue{
+  background: var(--color-bg-primary);
+}
+.section_white{
+  background: var(--color-bg-secondary);
+}
+.section__wrapper{
+  display:grid;
+  gap:60px;
+  grid-template-columns:[start-left] 1fr[start-right] 1fr [center] 1fr[end];
+  margin: 0 auto;
+  max-width:var(--layout-width);
+  position:relative;
+}
+.section_image{
+  grid-column: start-right / end;
+}
+.section__title{
+  font-weight:800;
+  font-size:40px;
+  line-height:120%;
+  color:var(--color-bg-secondary);
+  white-space: nowrap;
+}
+/* .site-decoration { 
+  position: absolute;
+  background-color: var(--color-bg-secondary);
+  transform: rotate(-15deg);
+  padding:155px;
+  padding-bottom: 175px;
+  margin-top:480px;
+  width: 99%;
+}  */
+/* Headling styles */
+.headling__top{
+  grid-column: start-left / start-right;
+  display:flex;
+  flex-direction: column;
+  gap:40px;
+}
+.headling_image{
+  margin-top: 40px;
+}
+.headling__middle{
+  display:flex;
+  flex-direction: column;
+  gap:24px;
+  align-items: center;
+  justify-content: center;
+}
+.headling-start{
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: center;
+}
+/*  middle-title */
+.benefits{
+  display:flex;
+  margin-bottom:144px;
+  padding-top:60px;
+  gap:78px;
+  justify-content: center;
+
+}
+.section__wrapper-middle{
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+  max-width:var(--layout-width);
+  margin: 0 auto;
+  margin-bottom: 0px;
+  padding-bottom: 120px;
+}
+.middle_title-text{
+  font-weight:600;
+  font-size:40px;
+  line-height:120%;
+  color:var(--color-caption);
+}
+.middle-text{
+  font-size:18px;
+  line-height:140%;
+  color:var(--color-text-primary);
+
+}
+.middle_image-2{
+  position:absolute;
+  margin-left:400px;
+  margin-top:50px;
+}
+.middle_image{
+  position:relative;
+}
+/* blue_section */
+.section__wrapper-blue{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  gap:24px;
+  margin-bottom:64px;
+}
+.blue-wrapper{
+  background:var(--color-bg-primary);
+  max-width:var(--layout-width);
+  gap:74px;
+  justify-content: space-evenly;
+  border-radius:var(--border-16);
+  padding-bottom: 0;
+}
+.white-wrapper{
+  background-color:var(--color-bg-secondary);
+}
+.section__title-former{
+  font-weight:600;
+  font-size:48px;
+  line-height:120%;
+  margin: 0 auto;
+  margin-top:120px;
+}
+.title-secondary{
+  color:var(--color-bg-secondary);
+  font-size: 40px;
+  margin-left:0;
+  margin-right:0;
+}
+.title-primary{
+  color:var(--color-caption);
+}
+.section__text{
+  font-weight:500;
+  line-height:140%;
+  margin: 0 auto;
+  margin-bottom:16px;
+}
+.text-primary{
+  font-size:17px;
+  color:var(--color-text-primary);
+}
+.text-secondary{
+  color:var(--color-text-secondary);
+  font-size:18px;
+  margin-right:0;
+  margin-left:0;
+}
+.button__secondary{
+  margin-bottom:24px;
+}
+/* card*/
+.card{
+  padding:48px 32px; 
+  border-radius:var(--border-8);
+  border: 1px solid var(--color-card-shadow);
+  display: grid;
+  gap: 12px;
+  align-content:center;
+}
+.card-wrapper{
+  gap:24px;
+}
+.card__primary{
+  background: var(--color-bg-secondary);
+}
+.card__secondary{
+  background:var(--color-bg-primary);
+
+}
+.card__table{
+  margin-bottom:28px;   
+}
+.button__card-primary{
+  color:var(--color-bg-secondary);
+  background:var(--color-bg-primary);
+  border-radius: var(--border-47);
+  padding: 12px 63px;
+}
+.vigoda{
+  margin:0;
+  padding: 8px 16px;
+  background: var(--color-benefit-secondary);
+  color:var(--color-bg-main-page);
+  font-size: 15px;
+  font-weight:800;
+  line-height:140%;
+  border-radius:var(--border-8);
+  justify-self:start;
+}
+.table__vigoda{
+  background:var(--color-benefit-primary);
+  padding: 8px 16px;
+  border-radius:var(--border-8);
+  display: grid;
+  justify-self: start;
+}
+.button__card-secondary{
+  color:var(--color-bg-primary);
+  background-color: var(--color-bg-secondary);
+  border-radius: var(--border-47);
+  padding: 12px 63px;
+}
+.table{
+  width:100%;
+  border-collapse: collapse;
+  table-layout:fixed ;
+}
+@media (max-width:var(--mobile-width)){
+  .section__wrapper{
+    display:flex;
+    flex-direction: column;
+  }
+  .section__wrapper-middle{
+    flex-direction: column;
+  }
+  .section__wrapper-blue{
+    display:flex;
+    flex-direction: column;
+  }
+  .footer__wrapper{
+    flex-direction: column;
+  }
+  .benefits{
+    flex-direction: column;
+  }
+  .list-wrapper{
+    flex-direction: column;
+  }
+  
+}
